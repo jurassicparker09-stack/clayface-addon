@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "clayaddon",
+  "version": "0.1.0",
+  "name": "Living Clay Add-on",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.clayaddon.ClayMod"],
+    "client": ["dev.clayaddon.ClayClient"]
+  },
+  "mixins": ["clayaddon.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.14", "minecraft": "~1.20.1", "java": ">=17", "fabric-api": "*" }
+}

@@ -1,0 +1,12 @@
+{
+  "item.clayaddon.clay_core": "Living Clay Core",
+  "item.clayaddon.mass_shaper": "Mass Shaper",
+  "item.clayaddon.face_shaper": "Face Shaper",
+  "item.clayaddon.clay_arm": "Clay Arm",
+  "item.clayaddon.clay_hammer": "Clay Hammer Fist",
+  "item.clayaddon.clay_blade": "Clay Blade",
+  "item.clayaddon.clay_spike": "Clay Spike",
+  "clayaddon.gained": "Your body turns to living clay",
+  "clayaddon.no_room": "Not enough room to grow",
+  "clayaddon.copied": "You now look like %s"
+}
